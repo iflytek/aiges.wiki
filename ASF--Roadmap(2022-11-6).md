@@ -36,7 +36,7 @@
 - APM扩展
 	- 对接开源apm: 如 skywalking，Zipkin
 ### AIGES加载器
--  在加载器出、入口以插件形式支持编解码，对上下行数据进行 编解码预后处理， 计划支持，但不限于以下:
+-  (社区)在加载器数据出、入口以插件形式支持编解码，对上下行数据进行编解码预后处理,支持但不限于以下:
 	- text
 		- plain
 		- json
@@ -50,6 +50,7 @@
 		- mp4
 		- H.264
 	- tensor…
+
 - Adapter Widget
 	- Cgo
 		- C/C++ wrapper
