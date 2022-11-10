@@ -1,1 +1,1 @@
-powered by © 2022 iflytek, Ltd.
+[法律声明](https://www.iflytek.com/legal) | [隐私保护](http://www.iflytek.com/privacy-web/#/)Copyright © 1999 - 2019 科大讯飞股份有限公司 版权所有[皖ICP备05001217号-1](https://beian.miit.gov.cn/) 
