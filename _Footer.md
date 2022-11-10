@@ -1,1 +1,1 @@
-powered by iflytek opensource 2022
+powered by © 2022 iflytek, Ltd.
